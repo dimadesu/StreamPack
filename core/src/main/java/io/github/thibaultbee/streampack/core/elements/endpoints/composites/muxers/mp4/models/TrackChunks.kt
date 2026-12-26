@@ -175,6 +175,7 @@ class TrackChunks(
             createNewChunk()
         }
 
+        @Suppress("DEPRECATION")
         val frameCopy =
             frame.copy(rawBuffer = frame.rawBuffer.deepCopy()) // Do not keep mediacodec buffer
         chunks.last().add(frameId, frameCopy)
